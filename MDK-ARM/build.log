@@ -1,0 +1,11 @@
+*** Using Compiler 'V6.18', folder: 'C:\Keil_v5\ARM\ARMCLANG\Bin'
+Build target 'u575_01'
+linking...
+u575_01\u575_01.axf: Error: L6218E: Undefined symbol __use_two_region_memory (referred from startup_stm32u575xx.o).
+u575_01\u575_01.axf: Error: L6218E: Undefined symbol __initial_sp (referred from entry2.o).
+Not enough information to list image symbols.
+Not enough information to list load addresses in the image map.
+Finished: 2 information, 0 warning and 2 error messages.
+"u575_01\u575_01.axf" - 2 Error(s), 0 Warning(s).
+Target not created.
+Build Time Elapsed:  00:00:01
